@@ -1,16 +1,16 @@
 {
   "name": "@cocreate/print",
   "version": "3.0.0",
-  "description": "A simple print component in vanilla javascript. Easily configured using HTML5 data-attributes and/or JavaScript API.",
+  "description": "Declarative browser printing component that prepares a selected element and its styles in an isolated document before printing.",
   "keywords": [
+    "javascript",
+    "browser",
     "print",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "printing",
+    "html",
+    "dom",
+    "document",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
