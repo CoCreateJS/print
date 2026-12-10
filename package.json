@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/print",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Declarative browser printing component that prepares a selected element and its styles in an isolated document before printing.",
   "keywords": [
     "javascript",
