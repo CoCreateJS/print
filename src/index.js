@@ -136,7 +136,7 @@ async function print(elements) {
 async function runPrint(action) {
     try {
         const elements = action.element.hasAttribute("print-query")
-            ? queryElements({ element: action.element, prefix: "print" }) : [action.element];
+            ? queryElements({ element: action.element, prefix: "print-" }) : [action.element];
         await print(elements);
         if (action.end) action.end();
         else action.element.dispatchEvent(new CustomEvent("printed", { bubbles: true }));
